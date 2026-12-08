@@ -3,8 +3,6 @@
 	<name>Vanilla Cooking Expanded - Stews</name>
 	<author>Oskar Potocki, Sarg Bjornson, Chowder</author>
 	<supportedVersions>
-	
-		
 		<li>1.7</li>
 		<li>1.5</li>
 		<li>1.6</li>
@@ -14,7 +12,7 @@
 		<li>
 			<packageId>VanillaExpanded.VCookE</packageId>
 			<displayName>Vanilla Cooking Expanded</displayName>
-			<steamWorkshopUrl></steamWorkshopUrl>
+			<steamWorkshopUrl/>
 			<downloadUrl>https://github.com/Vanilla-Expanded/VanillaCookingExpanded</downloadUrl>
 		</li>
 		<li>
@@ -34,11 +32,7 @@
 		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
 		<li>VanillaExpanded.VCookE</li>
 	</loadAfter>
-  
-	
-		
 	<packageId>VanillaExpanded.VCookEStews</packageId>
-	
 	<description>Vanilla Cooking Expanded - Stews is a first sub-module to the new Vanilla Cuisine Expanded mod series. This particular mod introduces medieval stews - which are more nutritious, more expensive soups that are cooked over time on the wood-fired pot.
 
 Ideal for your medieval colonies and long winter nights, these stews remove any debuffs from eating ingredients like insect meat and human meat! Time to sneak some human flesh into your diet.
